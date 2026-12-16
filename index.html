@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kadari Électricité · Électricien à Ganges, dépannage et installation</title>
+<meta name="description" content="Abderrahim Kadari, électricien à Ganges (Hérault). Dépannage, recherche de panne, tableaux électriques, rénovation, interphone, domotique. Particuliers et professionnels, 50 km autour de Ganges.">
+<meta property="og:title" content="Kadari Électricité · Électricien à Ganges">
+<meta property="og:description" content="Dépannage, recherche de panne, tableaux électriques, rénovation, interphone et domotique, 50 km autour de Ganges.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#0C1739">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A80'/%3E%3Crect x='22' y='10' width='20' height='44' rx='5' fill='%23F2F4F7'/%3E%3Crect x='25' y='13' width='14' height='20' rx='3' fill='%235BAA3F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Caveat:wght@500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css?v=10">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+</script>
+</head>
+<body>
+
+<p class="demo-bar">Maquette de démonstration réalisée par Gabriel Fortun. Ce n'est pas le site officiel de l'entreprise.</p>
+
+<div class="night">
+  <header class="top">
+    <a class="brand" href="#" aria-label="Kadari Électricité, accueil">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1E3A80"/><rect x="13.5" y="6" width="13" height="28" rx="3.5" fill="#F2F4F7"/><rect x="15.5" y="8" width="9" height="13" rx="2.2" fill="#5BAA3F"/></svg>
+      <span><b>Kadari</b><i>Électricien à Ganges, Hérault</i></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#prestations">Prestations</a>
+      <a href="#depannage">Dépannage</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#avis">Avis</a>
+      <a href="#zone">Secteur</a>
+    </nav>
+    <a class="btn btn-lamp top-call" href="tel:+33698223284">06 98 22 32 84</a>
+  </header>
+
+  <div class="night-grid">
+    <div class="night-stage">
+      <div class="stage" id="stage">
+        <canvas id="scene" aria-label="Maison en coupe, en 3D : chaque pièce s'allume ou s'éteint selon le tableau électrique." role="img"></canvas>
+        <p class="stage-hint">Faites glisser pour tourner la maison</p>
+      </div>
+    </div>
+
+    <div class="night-copy">
+      <section class="hero" data-focus="all">
+        <h1>On trouve la panne. On remet le courant.</h1>
+        <p class="lead">Abderrahim Kadari est électricien depuis plus de 15 ans. Il dépanne, installe et met aux normes chez les particuliers et les professionnels, à Ganges et 50 km autour.</p>
+        <div class="cta">
+          <a class="btn btn-lamp" href="tel:+33698223284">Appeler le 06 98 22 32 84</a>
+          <a class="btn btn-ghost" href="#prestations">Voir les prestations</a>
+        </div>
+        <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> <b>4,8 sur 5</b> sur Google (9 avis), <b>5 sur 5</b> sur PagesJaunes (7 avis)</p>
+
+        <div class="tableau" role="group" aria-label="Tableau électrique de la maison">
+          <div class="rail">
+            <div class="mod mod-main">
+              <span class="cal">40 A, 30 mA</span>
+              <div class="main-row">
+                <button class="lever" type="button" role="switch" aria-checked="false" data-main aria-label="Interrupteur général"></button>
+                <button class="test" type="button" data-test aria-label="Bouton test : simuler une panne">T</button>
+              </div>
+            </div>
+            <div class="mod"><span class="cal">20 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="sejour" aria-label="Circuit séjour et cuisine"></button></div>
+            <div class="mod"><span class="cal">16 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="bain" aria-label="Circuit salle de bain"></button></div>
+            <div class="mod"><span class="cal">10 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="ext" aria-label="Circuit éclairage extérieur"></button></div>
+            <div class="mod"><span class="cal">10 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="portail" aria-label="Circuit portail et interphone"></button></div>
+            <div class="mod"><span class="cal">16 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="chambre" aria-label="Circuit chambre"></button></div>
+            <div class="mod"><span class="cal">16 A</span><button class="lever" type="button" role="switch" aria-checked="true" data-c="bureau" aria-label="Circuit bureau"></button></div>
+          </div>
+          <div class="strip" aria-hidden="true">
+            <span>Général</span><span>Séjour</span><span>Bain</span><span>Dehors</span><span>Portail</span><span>Chambre</span><span>Bureau</span>
+          </div>
+        </div>
+        <div class="tableau-msg">
+          <p id="msg" aria-live="polite">Ce tableau commande la maison. Coupez un circuit pour voir, ou appuyez sur T pour simuler une panne.</p>
+          <button class="btn btn-ghost btn-s" type="button" id="repair" hidden>Faire réparer le circuit</button>
+        </div>
+      </section>
+
+      <section class="circuits" id="prestations">
+        <h2>Ce que fait l'entreprise, circuit par circuit</h2>
+        <p class="sub">La maison suit la lecture : chaque prestation montre l'endroit où elle se passe.</p>
+        <ol class="wire">
+          <li data-focus="all">
+            <h3>Dépannage et recherche de panne</h3>
+            <p>Panne électrique, armoire ou système qui ne répond plus : le défaut est localisé avant toute réparation. C'est ce que les clients citent le plus dans leurs avis.</p>
+            <button class="link-btn" type="button" data-test>Simuler une panne sur la maison</button>
+          </li>
+          <li data-focus="tableau">
+            <h3>Tableau électrique</h3>
+            <p>Installation, remplacement et câblage de tableaux et d'armoires électriques. Matériel Legrand, ABB et Eaton.</p>
+          </li>
+          <li data-focus="sejour">
+            <h3>Installation et rénovation</h3>
+            <p>Maison, local professionnel ou bâtiment : installation complète, rénovation de l'existant, raccordement, schéma électrique.</p>
+          </li>
+          <li data-focus="bain">
+            <h3>Mise aux normes et mise en sécurité</h3>
+            <p>Vérification de l'installation en place, mise en sécurité, mise aux normes.</p>
+          </li>
+          <li data-focus="ext">
+            <h3>Éclairage</h3>
+            <p>Installation de lumière, à l'intérieur comme à l'extérieur.</p>
+          </li>
+          <li data-focus="portail">
+            <h3>Interphone et portail</h3>
+            <p>Pose d'interphones, matériel Aiphone et Came. Un client de Laroque lui a confié le remplacement de deux moteurs de portail.</p>
+          </li>
+          <li data-focus="chambre">
+            <h3>Domotique</h3>
+            <p>Commande et programmation de l'installation. Matériel Theben.</p>
+          </li>
+          <li data-focus="bureau">
+            <h3>Courant faible</h3>
+            <p>Câblage téléphonique, prises de communication, installations en courant faible.</p>
+          </li>
+        </ol>
+        <div class="after" data-focus="all">
+          <p>Un doute sur une installation, une panne qui revient ? Le plus simple est d'en parler.</p>
+          <a class="btn btn-lamp" href="tel:+33698223284">Appeler le 06 98 22 32 84</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<main class="day">
+
+  <section class="sec depannage" id="depannage">
+    <div class="wrap two">
+      <figure class="bigquote">
+        <blockquote>« J'ai appelé ce matin et il est passé en soirée. »</blockquote>
+        <figcaption>Yvette L., avis PagesJaunes, mai 2026</figcaption>
+      </figure>
+      <div>
+        <h2>Une panne, comment ça se passe</h2>
+        <ol class="steps">
+          <li><h3>Vous appelez</h3><p>Du lundi au samedi, de 8 h à 20 h, au 06 98 22 32 84. Vous décrivez ce qui ne marche plus et depuis quand.</p></li>
+          <li><h3>Il cherche le défaut</h3><p>Avant de remplacer quoi que ce soit. « Très réactif avec le bon diagnostic », écrit une cliente en juillet 2026.</p></li>
+          <li><h3>Il répare et il explique</h3><p>« Quand on pose des questions, il nous explique le problème et la solution », raconte une autre.</p></li>
+        </ol>
+        <p class="note">Le délai dépend de la journée et de la distance. Il se donne par téléphone.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec parcours" id="parcours">
+    <div class="wrap">
+      <h2>Avant les maisons, les machines</h2>
+      <p class="intro">Abderrahim Kadari a passé près de neuf ans dans l'industrie, en technique puis en automatisme, avant de s'installer à son compte à Ganges. Une panne d'armoire ou d'automatisme, c'est son premier métier. Pour les professionnels, il intervient aussi sur les machines : installation, dépannage et entretien, en direct ou en sous-traitance.</p>
+      <ol class="line">
+        <li><time>2007</time><h3>Technicien</h3><p>Semco Engineering, région de Montpellier</p></li>
+        <li><time>2011</time><h3>Chef d'équipe</h3><p>Automatisme</p></li>
+        <li><time>2015</time><h3>Technicien méthodes</h3><p>Groupe Semco</p></li>
+        <li><time>2016</time><h3>À son compte</h3><p>Création d'AKA.ELEC à Ganges, puis formation de technicien supérieur de maintenance industrielle à l'AFPA d'Alès</p></li>
+        <li><time>2017</time><h3>Société Kadari</h3><p>Électricité générale, pour les particuliers et les professionnels</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec avis" id="avis">
+    <div class="wrap">
+      <div class="avis-head">
+        <h2>Ce que disent ses clients</h2>
+        <p class="scores"><span><b>4,8</b> sur 5 · Google, 9 avis</span><span><b>5</b> sur 5 · PagesJaunes, 7 avis</span></p>
+      </div>
+      <div class="quotes">
+        <figure class="q q-l"><blockquote>Électricien très professionnel, m'a trouvé une panne improbable ! Correct au niveau des prix, à recommander vivement.</blockquote><figcaption>Muriel S. · Google, 2025</figcaption></figure>
+        <figure class="q"><blockquote>Excellent artisan, très réactif avec le bon diagnostic. Recommandé. Merci pour les installations nickel.</blockquote><figcaption>Adeline D. · Google, juillet 2026</figcaption></figure>
+        <figure class="q"><blockquote>Lors d'une intervention à mon domicile j'ai apprécié sa très grande compétence, une totale efficacité pour un problème complexe, en plus d'une extrême courtoisie.</blockquote><figcaption>Jean-Claude K. · PagesJaunes, décembre 2019</figcaption></figure>
+        <figure class="q"><blockquote>Électricien expérimenté avec de grands savoir-faire. Réactif, efficace, je recommande les yeux fermés !</blockquote><figcaption>Kamardin A. · Google, janvier 2026</figcaption></figure>
+        <figure class="q q-l"><blockquote>Mr Kadari est un électricien vraiment compétent et agréable, qui, quand on pose des questions, nous explique le problème et la solution. Je le recommande vivement.</blockquote><figcaption>Yvette L. · PagesJaunes, mai 2026</figcaption></figure>
+        <figure class="q"><blockquote>2 kits moteur de portail à changer : travail bien fait. Efficacité et amabilité. Prix correct.</blockquote><figcaption>Pascal B., Laroque · PagesJaunes, septembre 2021</figcaption></figure>
+        <figure class="q"><blockquote>Honnête, réactif et rapidement disponible, nous sommes très contents de son intervention.</blockquote><figcaption>Pierre A. · Google, 2019</figcaption></figure>
+        <figure class="q"><blockquote>Ponctuel, efficace, sympathique.</blockquote><figcaption>Jean-Luc L. · PagesJaunes, octobre 2019</figcaption></figure>
+        <figure class="q"><blockquote>Un bon électricien qui a rapidement résolu mon problème.</blockquote><figcaption>Fred · PagesJaunes, octobre 2022</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec zone" id="zone">
+    <div class="wrap two two-map">
+      <div>
+        <h2>Ganges, et 50 km autour</h2>
+        <p class="intro">L'entreprise est installée à Ganges, au pied des Cévennes, et se déplace dans un rayon de 50 km : Hérault et Gard.</p>
+        <ul class="towns" aria-label="Communes desservies">
+          <li>Ganges</li><li>Cazilhac</li><li>Sumène</li><li>Brissac</li><li>Agonès</li><li>Le Vigan</li><li>Saint-Hippolyte-du-Fort</li><li>Sauve</li><li>Quissac</li><li>Saint-Martin-de-Londres</li><li>Viols-le-Fort</li><li>Saint-Mathieu-de-Tréviers</li><li>Sommières</li><li>Gignac</li><li>Alès</li><li>Montpellier</li>
+        </ul>
+        <dl class="facts">
+          <div><dt>Horaires</dt><dd>Du lundi au samedi, de 8 h à 20 h</dd></div>
+          <div><dt>Clients</dt><dd>Particuliers et professionnels</dd></div>
+          <div><dt>Règlement</dt><dd>Chèque ou virement bancaire</dd></div>
+          <div><dt>Adresse</dt><dd>14 rue des Mimosas, 34190 Ganges</dd></div>
+        </dl>
+      </div>
+      <div class="map" id="map" role="img" aria-label="Carte : cercle de 50 km autour de Ganges"></div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Une panne, un projet : appelez</h2>
+      <a class="bigtel" href="tel:+33698223284">06 98 22 32 84</a>
+      <p class="tel2">ou le <a href="tel:+33467471490">04 67 47 14 90</a>, du lundi au samedi de 8 h à 20 h</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <h3>Ou laissez un message</h3>
+      <div class="row">
+        <label>Votre nom<input name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label>Commune<input name="commune" autocomplete="address-level2"></label>
+        <label>Il s'agit de
+          <select name="sujet">
+            <option>Une panne</option><option>Un tableau électrique</option><option>Une installation ou une rénovation</option><option>Une mise aux normes</option><option>Un interphone ou un portail</option><option>De la domotique</option><option>Autre chose</option>
+          </select>
+        </label>
+      </div>
+      <label>Ce qui se passe<textarea name="message" rows="4" placeholder="Par exemple : le disjoncteur de la cuisine saute dès que le four démarre."></textarea></label>
+      <button class="btn btn-lamp" type="submit">Envoyer le message</button>
+      <p class="form-note" id="form-note" aria-live="polite">Maquette : ce formulaire n'envoie rien pour l'instant.</p>
+    </form>
+  </div>
+  <footer class="foot wrap">
+    <p>Kadari, SAS au capital de 6 000 € · SIREN 831 247 630 · RCS Montpellier · 14 rue des Mimosas, 34190 Ganges</p>
+    <p>Maquette de démonstration réalisée par Gabriel Fortun à partir d'informations publiques (Google, PagesJaunes, registre des entreprises). Ce n'est pas le site officiel de l'entreprise.</p>
+  </footer>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="app.js?v=10" defer></script>
+<script type="module" src="scene.js?v=10"></script>
+</body>
+</html>
